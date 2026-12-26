@@ -1,0 +1,18 @@
+Kavya Ziegler
+kavya.ziegler@example.com | (555) 010-2051 | Atlanta, GA
+SUMMARY
+Mobile Engineer working mostly with Flutter and GraphQL.
+EXPERIENCE
+Senior Mobile Engineer, Wingtip Robotics (2024 - Present)
+- Released a Flutter app with 57k downloads.
+- Reduced crashes by 36% after moving to SwiftUI and Kotlin.
+Mobile Engineer, Wingtip Media (2023 - 2024)
+- Released a Kotlin app with 60k downloads.
+- Reduced crashes by 52% after moving to Kotlin and SwiftUI.
+Mobile Engineer, Tailspin Bank (2019 - 2023)
+- Released a Kotlin app with 6k downloads.
+- Reduced crashes by 43% after moving to GraphQL and Flutter.
+EDUCATION
+B.S. Computer Science, State University, 2019
+SKILLS
+Flutter, GraphQL, SwiftUI, Kotlin, Jetpack, Swift

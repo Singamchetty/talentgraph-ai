@@ -1,0 +1,18 @@
+Nora Kim
+nora.kim@example.com | (555) 010-2087 | Seattle, WA
+SUMMARY
+Mobile Engineer working mostly with Swift and Jest.
+EXPERIENCE
+Mobile Engineer, Wingtip Health (2024 - Present)
+- Released a Jetpack app with 53k downloads.
+- Reduced crashes by 11% after moving to Jest and SwiftUI.
+Mobile Engineer, Fourth-Coffee Bank (2023 - 2024)
+- Reduced crashes by 32% after moving to SwiftUI and Swift.
+- Released a Swift app with 39k downloads.
+Mobile Engineer, Trey Robotics (2022 - 2023)
+- Released a SwiftUI app with 79k downloads.
+- Reduced crashes by 19% after moving to SwiftUI and Swift.
+EDUCATION
+B.S. Computer Science, State University, 2022
+SKILLS
+Swift, Jest, Jetpack, SwiftUI, GraphQL, Flutter

@@ -1,0 +1,15 @@
+Milan Dubois
+milan.dubois@example.com | (555) 010-2069 | Boston, MA
+SUMMARY
+Mobile Engineer working mostly with Java and Fastlane.
+EXPERIENCE
+Senior Mobile Engineer, Trey Systems (2018 - Present)
+- Reduced crashes by 16% after moving to Swift and Fastlane.
+- Released a Jest app with 55k downloads.
+Mobile Engineer, Contoso Health (2016 - 2018)
+- Released a Jest app with 67k downloads.
+- Reduced crashes by 28% after moving to Jest and Java.
+EDUCATION
+B.S. Computer Science, State University, 2016
+SKILLS
+Java, Fastlane, Swift, Jest, GraphQL, Kotlin, SwiftUI

@@ -1,0 +1,15 @@
+Noah Nakamura
+noah.nakamura@example.com | (555) 010-2084 | Atlanta, GA
+SUMMARY
+Data Engineer working mostly with Python and dbt.
+EXPERIENCE
+Data Engineer, Wingtip Media (2025 - Present)
+- Reduced warehouse cost by 15% by tuning BigQuery jobs.
+- Set up data quality checks in dbt and Databricks.
+Data Engineer, Tailspin Analytics (2022 - 2025)
+- Reduced warehouse cost by 31% by tuning Databricks jobs.
+- Set up data quality checks in Databricks and BigQuery.
+EDUCATION
+B.S. Computer Science, State University, 2022
+SKILLS
+Python, dbt, Kafka, BigQuery, Databricks, Airflow, Docker

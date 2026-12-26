@@ -1,0 +1,15 @@
+Emma Pereira
+emma.pereira@example.com | (555) 010-2027 | Atlanta, GA
+SUMMARY
+Backend Engineer working mostly with FastAPI and Go.
+EXPERIENCE
+Senior Backend Engineer, Coho Software (2018 - Present)
+- Built FastAPI services with MySQL handling 37k requests per minute.
+- Designed APIs in Docker used by 17 internal teams.
+Backend Engineer, Lucerne Media (2012 - 2018)
+- Moved a legacy system to Redis and FastAPI, cutting latency by 55%.
+- Designed APIs in Redis used by 49 internal teams.
+EDUCATION
+M.S. Computer Science, State University, 2012
+SKILLS
+FastAPI, Go, Docker, Redis, MySQL, Python, Django

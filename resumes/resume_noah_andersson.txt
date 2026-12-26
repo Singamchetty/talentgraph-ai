@@ -1,0 +1,12 @@
+Noah Andersson
+noah.andersson@example.com | (555) 010-2063 | Seattle, WA
+SUMMARY
+Backend Engineer working mostly with Django and Redis.
+EXPERIENCE
+Backend Engineer, Alpine Bank (2022 - Present)
+- Designed APIs in MySQL used by 21 internal teams.
+- Moved a legacy system to Django and MySQL, cutting latency by 16%.
+EDUCATION
+B.S. Computer Science, State University, 2022
+SKILLS
+Django, Redis, Flask, MySQL, AWS, FastAPI, Kafka, Java

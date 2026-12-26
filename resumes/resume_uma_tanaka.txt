@@ -1,0 +1,18 @@
+Uma Tanaka
+uma.tanaka@example.com | (555) 010-2072 | Boston, MA
+SUMMARY
+Backend Engineer working mostly with Python and Go.
+EXPERIENCE
+Senior Backend Engineer, Fourth-Coffee Systems (2025 - Present)
+- Moved a legacy system to Kafka and Python, cutting latency by 16%.
+- Designed APIs in Flask used by 67 internal teams.
+Backend Engineer, VanArsdel Travel (2018 - 2025)
+- Built Go services with Python handling 30k requests per minute.
+- Designed APIs in Go used by 15 internal teams.
+Backend Engineer, Trey Travel (2016 - 2018)
+- Built Python services with Go handling 35k requests per minute.
+- Designed APIs in Kafka used by 68 internal teams.
+EDUCATION
+M.S. Computer Science, State University, 2016
+SKILLS
+Python, Go, Kubernetes, Flask, Kafka, GCP, Docker

@@ -1,0 +1,12 @@
+Ravi Fischer
+ravi.fischer@example.com | (555) 010-2066 | Denver, CO
+SUMMARY
+Data Engineer working mostly with Scala and SQL.
+EXPERIENCE
+Data Engineer, Wingtip Retail (2023 - Present)
+- Built AWS pipelines feeding Scala with 72M rows a day.
+- Reduced warehouse cost by 55% by tuning Scala jobs.
+EDUCATION
+M.S. Computer Science, State University, 2023
+SKILLS
+Scala, SQL, AWS, BigQuery, Spark, Airflow

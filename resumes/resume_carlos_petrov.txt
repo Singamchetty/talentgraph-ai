@@ -1,0 +1,12 @@
+Carlos Petrov
+carlos.petrov@example.com | (555) 010-2078 | Chicago, IL
+SUMMARY
+Mobile Engineer working mostly with GraphQL and Flutter.
+EXPERIENCE
+Senior Mobile Engineer, Woodgrove Media (2016 - Present)
+- Released a SwiftUI app with 50k downloads.
+- Reduced crashes by 28% after moving to Java and SwiftUI.
+EDUCATION
+B.S. Computer Science, State University, 2016
+SKILLS
+GraphQL, Flutter, SwiftUI, Java, Kotlin, Jetpack, Firebase

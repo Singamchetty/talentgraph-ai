@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TalentGraph AI runtime files
+data/
+reports/
+summaries/
+uploads/

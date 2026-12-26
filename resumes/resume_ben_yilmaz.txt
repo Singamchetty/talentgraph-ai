@@ -1,0 +1,15 @@
+Ben Yilmaz
+ben.yilmaz@example.com | (555) 010-2003 | Boston, MA
+SUMMARY
+Data Engineer working mostly with Databricks and Snowflake.
+EXPERIENCE
+Senior Data Engineer, Fabrikam Retail (2021 - Present)
+- Built dbt pipelines feeding SQL with 90M rows a day.
+- Reduced warehouse cost by 43% by tuning AWS jobs.
+Data Engineer, Fourth-Coffee Retail (2018 - 2021)
+- Set up data quality checks in AWS and dbt.
+- Built dbt pipelines feeding AWS with 23M rows a day.
+EDUCATION
+M.S. Computer Science, State University, 2018
+SKILLS
+Databricks, Snowflake, dbt, SQL, AWS, BigQuery, Airflow

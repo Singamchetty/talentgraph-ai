@@ -1,0 +1,18 @@
+Emeka Becker
+emeka.becker@example.com | (555) 010-2060 | Chicago, IL
+SUMMARY
+Mobile Engineer working mostly with Firebase and Java.
+EXPERIENCE
+Senior Mobile Engineer, Trey Analytics (2025 - Present)
+- Released a Firebase app with 85k downloads.
+- Reduced crashes by 29% after moving to Jest and Firebase.
+Mobile Engineer, Alpine Robotics (2020 - 2025)
+- Released a Jest app with 42k downloads.
+- Reduced crashes by 53% after moving to Jest and Kotlin.
+Mobile Engineer, Tailspin Retail (2012 - 2020)
+- Released a Swift app with 82k downloads.
+- Reduced crashes by 27% after moving to Kotlin and Swift.
+EDUCATION
+M.S. Computer Science, State University, 2012
+SKILLS
+Firebase, Java, Flutter, Kotlin, Jest, Swift, SwiftUI, GraphQL

@@ -1,0 +1,12 @@
+Bianca Becker
+bianca.becker@example.com | (555) 010-2024 | Boston, MA
+SUMMARY
+Mobile Engineer working mostly with Jetpack and Firebase.
+EXPERIENCE
+Mobile Engineer, Alpine Analytics (2025 - Present)
+- Released a GraphQL app with 12k downloads.
+- Reduced crashes by 24% after moving to Firebase and GraphQL.
+EDUCATION
+B.S. Computer Science, State University, 2025
+SKILLS
+Jetpack, Firebase, Java, GraphQL, Swift, SwiftUI, Fastlane

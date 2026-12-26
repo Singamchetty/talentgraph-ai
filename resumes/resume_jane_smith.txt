@@ -1,0 +1,14 @@
+Jane Smith
+jane.smith@example.com | (555) 010-1008 | Portland, OR
+SUMMARY
+Backend engineer building internal APIs in Python.
+EXPERIENCE
+Software Engineer, Wingtip Media (2022 - Present)
+- Built Django REST services for a content platform.
+- Wrote PostgreSQL reports for the finance team.
+Junior Developer, Trey Software (2021 - 2022)
+- Maintained Python scripts and fixed bugs in a Flask app.
+EDUCATION
+B.S. Information Systems, Portland State University, 2021
+SKILLS
+Python, Django, Flask, PostgreSQL, Docker, Git
