@@ -1,0 +1,12 @@
+Hugo Moreau
+hugo.moreau@example.com | (555) 010-2033 | Atlanta, GA
+SUMMARY
+Mobile Engineer working mostly with Fastlane and Firebase.
+EXPERIENCE
+Mobile Engineer, Litware Robotics (2021 - Present)
+- Reduced crashes by 19% after moving to Fastlane and Swift.
+- Released a Fastlane app with 34k downloads.
+EDUCATION
+B.S. Computer Science, State University, 2021
+SKILLS
+Fastlane, Firebase, Swift, Flutter, GraphQL, Java, Jest, SwiftUI

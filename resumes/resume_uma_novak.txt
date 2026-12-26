@@ -1,0 +1,12 @@
+Uma Novak
+uma.novak@example.com | (555) 010-2090 | Austin, TX
+SUMMARY
+Backend Engineer working mostly with Python and Flask.
+EXPERIENCE
+Backend Engineer, Alpine Software (2021 - Present)
+- Built MySQL services with FastAPI handling 61k requests per minute.
+- Designed APIs in MySQL used by 23 internal teams.
+EDUCATION
+B.S. Computer Science, State University, 2021
+SKILLS
+Python, Flask, MySQL, FastAPI, GCP, Kafka, Django

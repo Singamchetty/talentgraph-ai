@@ -1,0 +1,18 @@
+Zoe Lopez
+zoe.lopez@example.com | (555) 010-2042 | Chicago, IL
+SUMMARY
+Mobile Engineer working mostly with GraphQL and Jetpack.
+EXPERIENCE
+Mobile Engineer, VanArsdel Bank (2025 - Present)
+- Released a Jest app with 80k downloads.
+- Reduced crashes by 10% after moving to GraphQL and Java.
+Mobile Engineer, Fourth-Coffee Health (2023 - 2025)
+- Released a Java app with 54k downloads.
+- Reduced crashes by 33% after moving to Kotlin and Jetpack.
+Mobile Engineer, Woodgrove Retail (2021 - 2023)
+- Released a Jetpack app with 59k downloads.
+- Reduced crashes by 60% after moving to GraphQL and Jetpack.
+EDUCATION
+B.S. Computer Science, State University, 2021
+SKILLS
+GraphQL, Jetpack, Kotlin, Jest, Java, Swift, Fastlane

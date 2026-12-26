@@ -1,0 +1,17 @@
+Senior Python Backend Engineer (Remote)
+
+We are hiring a backend engineer to build and scale the APIs behind our analytics product.
+
+Requirements
+- 4+ years of professional software engineering experience
+- Strong Python
+- FastAPI or Django
+- PostgreSQL
+- Docker
+
+Nice to have
+- Kafka
+- Kubernetes
+- AWS or GCP
+
+Education: Bachelor's degree in a technical field.

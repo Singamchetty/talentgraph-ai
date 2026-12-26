@@ -1,0 +1,12 @@
+Carlos Costa
+carlos.costa@example.com | (555) 010-2039 | Boston, MA
+SUMMARY
+Data Engineer working mostly with Spark and Python.
+EXPERIENCE
+Senior Data Engineer, Woodgrove Media (2014 - Present)
+- Built Python pipelines feeding Scala with 57M rows a day.
+- Set up data quality checks in Spark and dbt.
+EDUCATION
+B.S. Computer Science, State University, 2014
+SKILLS
+Spark, Python, Scala, dbt, AWS, SQL, Airflow

@@ -1,0 +1,12 @@
+Ravi Mbeki
+ravi.mbeki@example.com | (555) 010-2018 | Austin, TX
+SUMMARY
+Backend Engineer working mostly with Redis and Django.
+EXPERIENCE
+Backend Engineer, Woodgrove Software (2025 - Present)
+- Moved a legacy system to MySQL and Django, cutting latency by 32%.
+- Designed APIs in Flask used by 17 internal teams.
+EDUCATION
+B.S. Computer Science, State University, 2025
+SKILLS
+Redis, Django, Java, Flask, FastAPI, MySQL, GCP, Kafka

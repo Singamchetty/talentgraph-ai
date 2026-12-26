@@ -1,0 +1,12 @@
+Farah Sato
+farah.sato@example.com | (555) 010-2030 | Chicago, IL
+SUMMARY
+Data Engineer working mostly with Kafka and Spark.
+EXPERIENCE
+Senior Data Engineer, VanArsdel Systems (2020 - Present)
+- Reduced warehouse cost by 51% by tuning Spark jobs.
+- Built Kafka pipelines feeding Airflow with 72M rows a day.
+EDUCATION
+B.S. Computer Science, State University, 2020
+SKILLS
+Kafka, Spark, Databricks, Airflow, Snowflake, BigQuery, Scala, AWS

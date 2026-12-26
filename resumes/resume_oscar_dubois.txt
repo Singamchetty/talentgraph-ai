@@ -1,0 +1,12 @@
+Oscar Dubois
+oscar.dubois@example.com | (555) 010-2036 | Austin, TX
+SUMMARY
+Backend Engineer working mostly with Go and PostgreSQL.
+EXPERIENCE
+Backend Engineer, Contoso Travel (2023 - Present)
+- Built Go services with Java handling 66k requests per minute.
+- Moved a legacy system to PostgreSQL and Java, cutting latency by 20%.
+EDUCATION
+B.S. Computer Science, State University, 2023
+SKILLS
+Go, PostgreSQL, Java, Kubernetes, AWS, Flask, MySQL

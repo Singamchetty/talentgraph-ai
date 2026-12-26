@@ -1,0 +1,18 @@
+Dev Okafor
+dev.okafor@example.com | (555) 010-2075 | Seattle, WA
+SUMMARY
+Data Engineer working mostly with Python and Scala.
+EXPERIENCE
+Senior Data Engineer, Litware Travel (2021 - Present)
+- Built Scala pipelines feeding Python with 38M rows a day.
+- Reduced warehouse cost by 20% by tuning Databricks jobs.
+Data Engineer, Litware Analytics (2018 - 2021)
+- Set up data quality checks in Python and Scala.
+- Reduced warehouse cost by 42% by tuning Scala jobs.
+Data Engineer, Proseware Health (2016 - 2018)
+- Reduced warehouse cost by 57% by tuning Databricks jobs.
+- Set up data quality checks in Databricks and Scala.
+EDUCATION
+B.S. Computer Science, State University, 2016
+SKILLS
+Python, Scala, Databricks, Kafka, AWS, Snowflake

@@ -1,0 +1,15 @@
+Yusuf Schmidt
+yusuf.schmidt@example.com | (555) 010-2054 | Atlanta, GA
+SUMMARY
+Backend Engineer working mostly with Flask and AWS.
+EXPERIENCE
+Backend Engineer, Litware Robotics (2025 - Present)
+- Built AWS services with Redis handling 46k requests per minute.
+- Designed APIs in AWS used by 53 internal teams.
+Backend Engineer, Adatum Retail (2024 - 2025)
+- Designed APIs in Python used by 83 internal teams.
+- Built AWS services with Redis handling 90k requests per minute.
+EDUCATION
+B.S. Computer Science, State University, 2024
+SKILLS
+Flask, AWS, Go, Redis, GCP, Python, Docker, Java

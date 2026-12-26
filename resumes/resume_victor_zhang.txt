@@ -1,0 +1,15 @@
+Victor Zhang
+victor.zhang@example.com | (555) 010-2009 | Atlanta, GA
+SUMMARY
+Backend Engineer working mostly with Kubernetes and Java.
+EXPERIENCE
+Backend Engineer, Coho Media (2025 - Present)
+- Built PostgreSQL services with Kubernetes handling 48k requests per minute.
+- Moved a legacy system to PostgreSQL and MySQL, cutting latency by 38%.
+Backend Engineer, Northwind Media (2023 - 2025)
+- Moved a legacy system to Kubernetes and MySQL, cutting latency by 16%.
+- Designed APIs in Kubernetes used by 36 internal teams.
+EDUCATION
+M.S. Computer Science, State University, 2023
+SKILLS
+Kubernetes, Java, PostgreSQL, MySQL, Go, FastAPI

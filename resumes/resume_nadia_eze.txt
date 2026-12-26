@@ -1,0 +1,12 @@
+Nadia Eze
+nadia.eze@example.com | (555) 010-2000 | Seattle, WA
+SUMMARY
+Backend Engineer working mostly with AWS and Django.
+EXPERIENCE
+Senior Backend Engineer, Relecloud Media (2018 - Present)
+- Designed APIs in Django used by 72 internal teams.
+- Moved a legacy system to FastAPI and Django, cutting latency by 34%.
+EDUCATION
+M.S. Computer Science, State University, 2018
+SKILLS
+AWS, Django, Go, FastAPI, PostgreSQL, Kafka

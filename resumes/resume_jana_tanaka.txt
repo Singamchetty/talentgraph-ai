@@ -1,0 +1,12 @@
+Jana Tanaka
+jana.tanaka@example.com | (555) 010-2021 | Chicago, IL
+SUMMARY
+Data Engineer working mostly with BigQuery and Spark.
+EXPERIENCE
+Senior Data Engineer, Coho Systems (2020 - Present)
+- Reduced warehouse cost by 57% by tuning Databricks jobs.
+- Set up data quality checks in Airflow and Databricks.
+EDUCATION
+B.S. Computer Science, State University, 2020
+SKILLS
+BigQuery, Spark, AWS, Airflow, Databricks, Python, SQL

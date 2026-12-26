@@ -1,0 +1,15 @@
+Maya Quint
+maya.quint@example.com | (555) 010-2048 | Atlanta, GA
+SUMMARY
+Data Engineer working mostly with Airflow and dbt.
+EXPERIENCE
+Data Engineer, Litware Media (2025 - Present)
+- Reduced warehouse cost by 23% by tuning SQL jobs.
+- Built Spark pipelines feeding Docker with 56M rows a day.
+Data Engineer, VanArsdel Retail (2024 - 2025)
+- Reduced warehouse cost by 48% by tuning SQL jobs.
+- Built Docker pipelines feeding AWS with 84M rows a day.
+EDUCATION
+B.S. Computer Science, State University, 2024
+SKILLS
+Airflow, dbt, Spark, SQL, AWS, Docker, Snowflake, Kafka

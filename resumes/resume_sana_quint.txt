@@ -1,0 +1,18 @@
+Sana Quint
+sana.quint@example.com | (555) 010-2045 | Chicago, IL
+SUMMARY
+Backend Engineer working mostly with PostgreSQL and Kubernetes.
+EXPERIENCE
+Senior Backend Engineer, Tailspin Retail (2024 - Present)
+- Built PostgreSQL services with Kafka handling 81k requests per minute.
+- Designed APIs in FastAPI used by 5 internal teams.
+Backend Engineer, Contoso Retail (2020 - 2024)
+- Designed APIs in PostgreSQL used by 7 internal teams.
+- Built FastAPI services with PostgreSQL handling 70k requests per minute.
+Backend Engineer, Fabrikam Media (2019 - 2020)
+- Built Kubernetes services with PostgreSQL handling 16k requests per minute.
+- Designed APIs in PostgreSQL used by 13 internal teams.
+EDUCATION
+B.S. Computer Science, State University, 2019
+SKILLS
+PostgreSQL, Kubernetes, FastAPI, Kafka, Django, AWS

@@ -1,0 +1,15 @@
+Ruth Zhang
+ruth.zhang@example.com | (555) 010-2057 | Denver, CO
+SUMMARY
+Data Engineer working mostly with Airflow and Kafka.
+EXPERIENCE
+Data Engineer, Humongous Bank (2025 - Present)
+- Set up data quality checks in Databricks and BigQuery.
+- Reduced warehouse cost by 22% by tuning Snowflake jobs.
+Data Engineer, Coho Health (2021 - 2025)
+- Built Airflow pipelines feeding Snowflake with 72M rows a day.
+- Set up data quality checks in Databricks and Spark.
+EDUCATION
+B.S. Computer Science, State University, 2021
+SKILLS
+Airflow, Kafka, BigQuery, Snowflake, Databricks, Spark, Scala, Python

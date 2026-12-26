@@ -1,0 +1,12 @@
+Dev Pereira
+dev.pereira@example.com | (555) 010-2006 | Denver, CO
+SUMMARY
+Mobile Engineer working mostly with Swift and Jest.
+EXPERIENCE
+Mobile Engineer, Alpine Travel (2025 - Present)
+- Released a Flutter app with 55k downloads.
+- Reduced crashes by 39% after moving to Swift and Flutter.
+EDUCATION
+B.S. Computer Science, State University, 2025
+SKILLS
+Swift, Jest, Flutter, Firebase, Fastlane, Jetpack

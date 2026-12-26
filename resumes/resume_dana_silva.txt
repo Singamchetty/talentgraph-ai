@@ -1,0 +1,15 @@
+Dana Silva
+dana.silva@example.com | (555) 010-2012 | Austin, TX
+SUMMARY
+Data Engineer working mostly with AWS and Kafka.
+EXPERIENCE
+Senior Data Engineer, Contoso Retail (2018 - Present)
+- Built Airflow pipelines feeding Databricks with 22M rows a day.
+- Set up data quality checks in AWS and Databricks.
+Data Engineer, Alpine Robotics (2012 - 2018)
+- Built AWS pipelines feeding Databricks with 25M rows a day.
+- Reduced warehouse cost by 26% by tuning Airflow jobs.
+EDUCATION
+B.S. Computer Science, State University, 2012
+SKILLS
+AWS, Kafka, Airflow, Databricks, Snowflake, SQL, dbt

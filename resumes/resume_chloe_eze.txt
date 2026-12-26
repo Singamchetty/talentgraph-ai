@@ -1,0 +1,12 @@
+Chloe Eze
+chloe.eze@example.com | (555) 010-2015 | Atlanta, GA
+SUMMARY
+Mobile Engineer working mostly with Jetpack and Swift.
+EXPERIENCE
+Mobile Engineer, Wingtip Software (2025 - Present)
+- Reduced crashes by 44% after moving to Java and Jetpack.
+- Released a Jetpack app with 10k downloads.
+EDUCATION
+M.S. Computer Science, State University, 2025
+SKILLS
+Jetpack, Swift, SwiftUI, Java, Firebase, GraphQL, Kotlin, Flutter
